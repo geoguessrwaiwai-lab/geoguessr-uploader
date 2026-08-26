@@ -1,0 +1,8 @@
+node_modules/
+.env
+storage-state.json
+last-import-*.png
+batch-results.json
+.DS_Store
+npm-debug.log*
+
